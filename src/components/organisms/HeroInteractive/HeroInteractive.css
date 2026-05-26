@@ -1,0 +1,29 @@
+/* Proximity/fleeing button bounce animations */
+.fleeing {
+  animation: flee-bounce 0.28s cubic-bezier(0.34, 1.65, 0.64, 1) both;
+}
+
+@keyframes flee-bounce {
+  0%   { transform: scale(1.08) rotate(-4deg); }
+  40%  { transform: scale(0.92) rotate(3deg);  }
+  70%  { transform: scale(1.04) rotate(-2deg); }
+  100% { transform: scale(1)    rotate(0deg);  }
+}
+
+/* Base button overrides for custom offsets and shadows */
+#btn-yes {
+  box-shadow: 0 4px 0 var(--color-primary-hover), 0 6px 16px rgba(107, 79, 63, 0.15);
+}
+
+#btn-yes:active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: 0 2px 0 var(--color-primary-hover), 0 3px 8px rgba(107, 79, 63, 0.15);
+}
+
+#btn-no {
+  box-shadow: 0 4px 0 var(--color-secondary-hover), 0 6px 16px rgba(107, 79, 63, 0.15);
+}
+
+#btn-no:active {
+  transform: scale(0.98);
+}
